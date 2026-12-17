@@ -1,0 +1,23 @@
+:root {
+  color-scheme: light;
+  font: 100%/1.6 system-ui, sans-serif;
+  color: #172033;
+  background: #fff;
+}
+
+body { margin: 0; }
+.masthead { border-bottom: 1px solid #d5deed; background: #f2f6fc; }
+nav, main, footer { box-sizing: border-box; max-width: 46rem; margin-inline: auto; padding-inline: 1.25rem; }
+nav { display: flex; flex-wrap: wrap; column-gap: 1.5rem; row-gap: .3rem; padding-block: 1rem; }
+nav [aria-current] { color: #172033; font-weight: 650; }
+main { padding-block: 2.4rem; }
+footer { border-top: 1px solid #d5deed; padding-block: 1rem 2rem; }
+h1, h2 { line-height: 1.22; text-wrap: balance; }
+h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 5vw + .75rem, 3.25rem); }
+h2 { margin-block: 2rem .55rem; font-size: 1.35rem; }
+p { margin-block: .65rem 1rem; }
+.lead { color: #354560; font-size: 1.2rem; margin-block: 0 1.2rem; }
+a { color: #123f92; text-underline-offset: .15em; overflow-wrap: anywhere; }
+a:hover { color: #072860; }
+a:focus-visible { outline: 2px solid #123f92; outline-offset: 3px; }
+.links { padding-inline-start: 1.25rem; }

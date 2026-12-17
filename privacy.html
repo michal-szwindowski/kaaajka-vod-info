@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Polityka prywatności aplikacji Kaaajka VOD Archive.">
+  <title>Polityka prywatności | Kaaajka VOD Archive</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <nav aria-label="Strony aplikacji">
+      <a href="./">Kaaajka VOD Archive</a>
+      <a href="privacy.html" aria-current="page">Polityka prywatności</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Polityka prywatności</h1>
+    <p class="lead">Jak Kaaajka VOD Archive korzysta z danych YouTube i Twitcha.</p>
+    <section aria-labelledby="dane">
+      <h2 id="dane">Dane i cel przetwarzania</h2>
+      <p>Aplikacja korzysta z YouTube API Services oraz publicznego API Twitcha.
+        Za zgodą operatora odczytuje identyfikator kanału, katalog filmów, ich dostępność i metadane
+        oraz playlisty i ich zawartość, w tym dane dostępne wyłącznie po zalogowaniu. Używa tych danych do
+        wykrywania duplikatów, wznawiania transferów i dopasowywania playlist. Dane Twitcha obejmują
+        publiczne nagrania i ich tytuły, czasy, kategorie oraz identyfikatory transmisji.</p>
+      <p>Po zatwierdzeniu importu aplikacja może przesłać materiał i jego opis na YouTube, dodać film
+        do playlisty, utworzyć playlistę i zmienić widoczność nowego filmu. Uprawnienie OAuth służy wyłącznie
+        do obsługi autoryzowanego kanału archiwum. Aplikacja nie pobiera haseł, danych płatniczych ani
+        prywatnych wiadomości lub historii oglądania.</p>
+    </section>
+    <section aria-labelledby="przechowywanie">
+      <h2 id="przechowywanie">Przechowywanie i udostępnianie</h2>
+      <p>Token odświeżania, raporty i stan archiwizacji są przechowywane na serwerze operatora
+        w Oracle Cloud. Dostęp jest ograniczony do administratora i osób upoważnionych przez
+        operatora kanału. Baza zapisuje powiązania nagrań, stan zadań i sesji oraz dane potrzebne
+        do ich odtworzenia. Serwer zachowuje siedem dziennych kopii bazy. Operator usuwa lub odświeża
+        przechowywane dane katalogowe YouTube po upływie najwyżej 30 dni.</p>
+      <p>Nowe filmy i przeznaczone do publikacji metadane są przesyłane do YouTube. Aplikacja
+        nie sprzedaje danych Google ani nie wykorzystuje ich do reklamy. Jeśli operator włączy
+        powiadomienia zewnętrzne, komunikat obejmie tylko identyfikator VOD-u Twitcha i powód błędu
+        bez tokenów czy danych o niepublicznych filmach. Publiczny serwis informacyjny nie prowadzi
+        własnej analityki. Dostawca hostingu może rejestrować techniczne dane żądań HTTP.</p>
+    </section>
+    <section aria-labelledby="zgoda">
+      <h2 id="zgoda">Cofnięcie zgody i usuwanie danych</h2>
+      <p>Operator może wycofać dostęp w <a href="https://security.google.com/settings/security/permissions">ustawieniach
+        konta Google</a> lub przez kontakt poniżej. Po cofnięciu zgody lub otrzymaniu żądania
+        operator zatrzymuje synchronizację, unieważnia token i usuwa dane pozyskane na podstawie zgody
+        najpóźniej w ciągu 7 dni kalendarzowych, również z lokalnych kopii i raportów.
+        Dane zapisane przez aplikację i filmy zapisane przez YouTube są zarządzane osobno.
+        Do usunięcia filmu z kanału służy YouTube Studio.</p>
+      <p>Dane przetwarzane przez dostawcę API podlegają <a href="https://policies.google.com/privacy">Polityce prywatności Google</a>.
+        Korzystając z aplikacji, akceptujesz <a href="https://www.youtube.com/t/terms">Warunki korzystania z YouTube</a>.</p>
+    </section>
+    <section aria-labelledby="kontakt">
+      <h2 id="kontakt">Kontakt i operator danych</h2>
+      <p>Za aplikację odpowiada administrator Archiwum Streamów Kaaajki
+        (<a href="https://github.com/michal-szwindowski">michal-szwindowski</a>).
+        W sprawach związanych z danymi i ich usunięciem napisz na
+        <a href="mailto:michal.szwindowski@gmail.com">michal.szwindowski@gmail.com</a>.</p>
+    </section>
+  </main>
+  <footer><p><a href="./">Strona aplikacji</a></p></footer>
+</body>
+</html>
